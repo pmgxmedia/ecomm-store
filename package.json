@@ -1,5 +1,23 @@
 {
-  "dependencies": {
-    "socket.io": "^4.8.3"
-  }
+  "name": "african-goods-store",
+  "version": "1.0.0",
+  "description": "E-commerce store showcasing authentic African products",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pmgxmedia/ecomm-store.git"
+  },
+  "keywords": [
+    "ecommerce",
+    "african",
+    "store",
+    "shopping",
+    "cart"
+  ],
+  "author": "pmgxmedia",
+  "license": "MIT"
 }
