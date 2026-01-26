@@ -120,6 +120,8 @@ document.addEventListener('DOMContentLoaded', function() {
     loadCart();
     displayProducts('all');
     setupEventListeners();
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
 });
 
 // Setup Event Listeners
